@@ -1,0 +1,19 @@
+# maintenance workspace (private协作指令，不进入公共仓)
+CLAUDE.md
+.claude/
+
+# editor / OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# python / node / 杂项构建产物（预留，目前仓内无代码）
+__pycache__/
+*.pyc
+node_modules/
+dist/
+build/

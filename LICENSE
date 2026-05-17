@@ -1,0 +1,30 @@
+thinking-gym 采用双 license：
+
+- **文档 / 协议文本 / case 等**（`*.md`、`mechanisms/`、`real_cases/`、README、POST 等）
+  → CC BY-SA 4.0（Creative Commons Attribution-ShareAlike 4.0 International）
+  → 全文见 [`LICENSE-docs`](./LICENSE-docs)
+  → 含义：允许复制、修改、分发，但需署名 + 衍生作品同样以 CC BY-SA 4.0 释出
+
+- **可独立使用的代码片段 / 配置 snippet**（如 `claude-md-snippet.md` / `agents-md-snippet.md` / `skill/SKILL.md` 中标记为代码块的 prompt 文本，以及未来可能加入的脚本类内容）
+  → MIT License
+  → 全文见 [`LICENSE-code`](./LICENSE-code)
+  → 含义：允许任意使用，仅保留版权声明
+
+## 为什么双 license
+
+thinking-gym 的核心价值是**方法论 + 设计原理**（小论文）——这部分按 CC BY-SA 释出，
+确保衍生与商业封装仍然回到开源生态，避免方法论被"prompt engineering 课程"私有化包装。
+
+而 prompt 文本本身作为"可粘贴使用的工具"，按 MIT 释出，允许使用者自由集成到工作流里，
+不要求他们自己的产品也开源——这是工具应有的姿势。
+
+## 引用 / 署名建议
+
+引用本项目时建议格式：
+
+> thinking-gym (URL), licensed under CC BY-SA 4.0 (docs) / MIT (code snippets).
+
+---
+
+> 注：本仓库当前的版权人为「the thinking-gym authors and contributors」。
+> 项目作者可在正式发布前替换为本人或机构署名。
